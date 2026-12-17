@@ -168,10 +168,10 @@
 
   <!-- ══════════ INVOICE PREVIEW ══════════ -->
   <section id="preview-wrap" aria-label="Invoice preview" style="flex:1; overflow:auto; padding:32px 24px; background:var(--counter-linen);">
-    <div id="invoice-page" style="width:794px; margin:0 auto; background:var(--sheet-white); padding:44px 48px; box-shadow:var(--shadow-paper); font-size:14px; line-height:1.6; color:var(--ledger-ink);">
+    <div id="invoice-page" style="width:794px; margin:0 auto; background:var(--sheet-white); padding:30px 44px; box-shadow:var(--shadow-paper); font-size:14px; line-height:1.6; color:var(--ledger-ink);">
 
       <!-- Header -->
-      <div class="pv-head" style="display:flex; align-items:center; justify-content:space-between; gap:24px; padding-bottom:26px; border-bottom:2px solid var(--tan-rule); margin-bottom:32px;">
+      <div class="pv-head" style="display:flex; align-items:center; justify-content:space-between; gap:24px; padding-bottom:18px; border-bottom:2px solid var(--tan-rule); margin-bottom:20px;">
         <div style="display:flex; align-items:center; gap:18px;">
           <img class="pv-logo" src="logo.png" alt="Blak Ginja logo" width="88" height="88" decoding="async" fetchpriority="high" style="width:88px; height:88px; object-fit:contain; flex-shrink:0;">
           <div>
@@ -194,8 +194,8 @@
       </div>
 
       <!-- Bill to -->
-      <div style="margin-bottom:32px;">
-        <div style="background:var(--ginger-wash); border-left:4px solid var(--ginger-root); border-radius:0 6px 6px 0; padding:18px 22px;">
+      <div style="margin-bottom:20px;">
+        <div style="background:var(--ginger-wash); border-left:4px solid var(--ginger-root); border-radius:0 6px 6px 0; padding:14px 20px;">
           <div style="font-size:11px; font-weight:600; letter-spacing:2px; text-transform:uppercase; color:var(--burnt-ginger); margin-bottom:8px;">Bill To</div>
           <div id="pv-billname" style="font-family:'Playfair Display', Georgia, serif; font-size:20px; font-weight:600; color:var(--ledger-ink);">--</div>
           <div id="pv-location" style="display:none; font-size:13px; color:var(--ledger-ink); margin-top:2px;"></div>
@@ -208,20 +208,20 @@
       <!-- Line items table. The table, totals and payment details ship pre-filled with
            the fresh-page (bulk, no items) state so the preview does not jump on load;
            js/render/preview.js replaces this content on init. -->
-      <div style="border-radius:8px; overflow:hidden; box-shadow:var(--shadow-table); margin-bottom:30px;">
+      <div style="border-radius:8px; overflow:hidden; box-shadow:var(--shadow-table); margin-bottom:18px;">
         <div id="pv-thead" style="display:flex; background:var(--ledger-ink); color:var(--sheet-white);"><div style="flex:1; min-width:0; padding:13px 16px; font-size:11px; font-weight:600; letter-spacing:1.2px; text-transform:uppercase;">Description</div><div class="pv-mid" style="width:60px; padding:13px 8px; font-size:11px; font-weight:600; letter-spacing:1.2px; text-transform:uppercase; text-align:center;">Qty</div><div class="pv-mid" style="width:80px; padding:13px 8px; font-size:11px; font-weight:600; letter-spacing:1.2px; text-transform:uppercase; text-align:center;">Size</div><div class="pv-mid" style="width:100px; padding:13px 8px; font-size:11px; font-weight:600; letter-spacing:1.2px; text-transform:uppercase; text-align:center;">Rate</div><div class="pv-amt" style="width:130px; padding:13px 16px; font-size:11px; font-weight:600; letter-spacing:1.2px; text-transform:uppercase; text-align:right;">Amount</div></div>
         <div id="pv-tbody"><div style="padding:24px 16px; text-align:center; color:var(--field-loam); font-size:13px; background:var(--sheet-white);">No items yet. Add items in the editor to see them here.</div></div>
       </div>
 
       <!-- Totals -->
-      <div style="display:flex; justify-content:flex-end; margin-bottom:38px;">
+      <div style="display:flex; justify-content:flex-end; margin-bottom:18px;">
         <div class="pv-totals-box" style="width:290px; border-top:2px solid var(--tan-rule); padding-top:14px;">
           <div id="pv-totals"><div style="display:flex; justify-content:space-between; padding:5px 0; font-size:14px; color:var(--field-loam);"><span>Subtotal</span><span>₵0.00</span></div><div style="display:flex; justify-content:space-between; margin-top:12px; padding-top:14px; border-top:2px solid var(--ginger-root); font-family:'Playfair Display', Georgia, serif; font-size:20px; font-weight:700; color:var(--ledger-ink);"><span>Total</span><span style="color:var(--burnt-ginger);">₵0.00</span></div></div>
         </div>
       </div>
 
       <!-- Payment box -->
-      <div class="pv-pay" style="background:var(--ledger-ink); color:var(--sheet-white); border-radius:8px; padding:24px 28px; display:grid; grid-template-columns:1fr 1fr; gap:20px; font-size:13px;">
+      <div class="pv-pay" style="background:var(--ledger-ink); color:var(--sheet-white); border-radius:8px; padding:16px 22px; display:grid; grid-template-columns:1fr 1fr; gap:20px; font-size:13px;">
         <div>
           <div style="font-size:11px; letter-spacing:2px; text-transform:uppercase; color:var(--ginger-root); font-weight:600; margin-bottom:8px;">Payment Instructions</div>
           <div style="line-height:1.7; color:var(--smoke-on-ink);">Please pay via <span style="color:var(--sheet-white); font-weight:600;">Mobile Money</span> or <span style="color:var(--sheet-white); font-weight:600;">Bank Transfer</span> to <span id="pv-payname">Mary Bluawofogbe</span>.</div>
@@ -236,8 +236,20 @@
         </div>
       </div>
 
+      <!-- Booking & Payment Terms -->
+      <div class="pv-terms" style="margin-top:14px; padding:10px 0 0; border-top:1px solid var(--tan-rule);">
+        <div style="font-size:11px; font-weight:600; letter-spacing:1.6px; text-transform:uppercase; color:var(--burnt-ginger); margin-bottom:5px;">Booking &amp; Payment Terms</div>
+        <ol style="margin:0; padding-left:16px; font-size:11px; line-height:1.38; color:var(--field-loam);">
+          <li><strong style="color:var(--ledger-ink); font-weight:600;">Lead Time &amp; Deposit:</strong> Bulk orders of 50 or more bottles require at least 5 days&apos; notice. Mobile bar bookings for 50 or more guests require at least 10 days&apos; notice. A non-refundable 50% deposit is required to confirm your booking and begin sourcing and preparation. No order is confirmed until the deposit is received.</li>
+          <li><strong style="color:var(--ledger-ink); font-weight:600;">Balance Payment:</strong> The remaining 50% balance is due on the day of delivery for bulk orders, or one day before the event date for event bookings, with final settlement completed within 3 days after the event date.</li>
+          <li><strong style="color:var(--ledger-ink); font-weight:600;">Rush Orders:</strong> Orders placed with less than the required notice are subject to availability and attract an additional rush fee.</li>
+          <li><strong style="color:var(--ledger-ink); font-weight:600;">Rescheduling:</strong> Deposits are non-refundable, as fresh seasonal ingredients are sourced immediately upon confirmation. Bookings may be rescheduled once with advance notice, subject to availability.</li>
+          <li><strong style="color:var(--ledger-ink); font-weight:600;">Acceptance:</strong> Payment of the deposit or written confirmation of this invoice constitutes acceptance of these terms and Blak Ginja&apos;s full Terms &amp; Conditions at <a href="https://blakginja.com/terms" target="_blank" rel="noopener noreferrer" style="color:var(--burnt-ginger); text-decoration:underline; text-underline-offset:2px;">blakginja.com/terms</a>.</li>
+        </ol>
+      </div>
+
       <!-- Thank you -->
-      <div style="text-align:center; margin-top:26px; font-family:'Playfair Display', Georgia, serif; font-size:16px; color:var(--field-loam); letter-spacing:0.5px;"><span style="color:var(--ginger-root); font-size:13px;">✦</span>&nbsp;&nbsp;Thank you for your business&nbsp;&nbsp;<span style="color:var(--ginger-root); font-size:13px;">✦</span></div>
+      <div style="text-align:center; margin-top:14px; font-family:'Playfair Display', Georgia, serif; font-size:16px; color:var(--field-loam); letter-spacing:0.5px;"><span style="color:var(--ginger-root); font-size:13px;">✦</span>&nbsp;&nbsp;Thank you for your business&nbsp;&nbsp;<span style="color:var(--ginger-root); font-size:13px;">✦</span></div>
 
     </div>
   </section>

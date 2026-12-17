@@ -43,6 +43,7 @@
   .pv-pay { grid-template-columns: 1fr !important; }
   /* phone/email links: 24px+ tap targets (preview only; the PDF header keeps its spacing) */
   #invoice-page a { display: inline-block; padding: 4px 0; }
+  #invoice-page .pv-terms a { display: inline; padding: 0; }
 }
 
 /* ---------- Touch input: comfortable targets, no iOS zoom on focus ---------- */

@@ -52,3 +52,6 @@ h1, h2 { margin: 0; }
 /* Long unbroken text (descriptions, emails, big amounts) wraps instead of
    spilling into the next invoice column or being clipped by the table. */
 #invoice-page { overflow-wrap: anywhere; }
+/* Keep the payment and invoice terms blocks intact across PDF/print page breaks. */
+.pv-pay, .pv-terms { break-inside: avoid; page-break-inside: avoid; }
+.pv-terms li + li { margin-top: 2px; }
